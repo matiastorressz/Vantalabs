@@ -16,9 +16,6 @@ import {
   Check,
   ChevronDown,
   Sparkles,
-  Cpu,
-  Monitor,
-  Workflow,
 } from "lucide-react";
 
 const services = [
@@ -87,6 +84,7 @@ const fadeUp = {
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -182,7 +180,8 @@ export default function Home() {
       <section className="relative min-h-[790px] flex items-center pt-28">
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[750px] h-[500px] bg-blue-600/[0.13] blur-[140px] rounded-full" />
-          <div className="absolute inset-0 opacity-[0.12]"
+          <div
+            className="absolute inset-0 opacity-[0.12]"
             style={{
               backgroundImage:
                 "linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px)",
@@ -578,7 +577,7 @@ export default function Home() {
           </a>
 
           <p className="text-xs text-gray-500">
-            © {new Date().getFullYear()} VantaLabs. All rights reserved.
+            © 2026 VantaLabs. All rights reserved.
           </p>
 
           <a href="#contact" className="text-sm text-gray-400 hover:text-white transition">
